@@ -40,11 +40,11 @@ themapper is minimalistic and fast ADO.NET entity mapping library.
                     using (IDataReader rdr = cmd.ExecuteReader())
                     {
                         // read to end and return list of mapped entities
-                        List<User> users = hmapper.DBMapper.Instance.Map2List<User>(rdr);
+                        List<User> users = themapper.DBMapper.Instance.Map2List<User>(rdr);
 
                         // convert that list into DataTable, useful when passing
                         // user defined table types to stored procedures/functions
-                        DataTable tbl = hmapper.DBMapper.Instance.ToTable<User>(users);
+                        DataTable tbl = themapper.DBMapper.Instance.ToTable<User>(users);
                     }
                 }
             }
